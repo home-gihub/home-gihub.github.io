@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text font generator</title>
+</head>
+<body>
+    <main>
+        <h1>Text font generator</h1>
+        <label for="input">Input:</label>
+        <textarea id="input"></textarea>
+        <br>
+        <blockquote id="error"></blockquote>
+        <blockquote>Some characters are not supported on some types.</blockquote>
+        <label for="type">Font type:</label>
+        <select id="type">
+            <option value="regind">Regional indicator (emoji big)</option>
+            <option value="gothic">Gothic/Blackletter</option>
+            <option value="cursive">Cursive/Script</option>
+        </select>
+        <button id="submit">Emojify!</button>
+        <br>
+        <label for="output">Output:</label>
+        <textarea id="output"></textarea>
+    </main>
+    <script src="./script.js"></script>
+    <style>
+        * { font-family: sans-serif; }
+        main { width: fit-content;margin: auto;}
+    </style>
+</body>
+</html>
