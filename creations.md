@@ -24,5 +24,5 @@ These are the webpages i have made
 [Zooming Text Maker](./creations/zoommaker/index.html)
 > YTMND throwback
 
-[XP Menu](./creations/xpmenu/index.html)
-> An interactive xp tarkbar without JavaScript
+[Text font generator](./creations/textfont/index.html)
+> Turn text into different fonts
