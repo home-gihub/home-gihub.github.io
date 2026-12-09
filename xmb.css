@@ -197,3 +197,12 @@ opacity: 0;
     margin-bottom: 1rem;
     transform: scale(1.1);
 }
+
+.itemdesc {
+    color: #cccccc;
+    font-size: small;
+}
+
+a {
+    color: white;
+}
