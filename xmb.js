@@ -258,6 +258,7 @@ XMB = [
     }
 ];
 
+let tickSound = document.getElementById("tick")
 let catItemEls = [];
 
 function makeCatBar(xmb) {
@@ -283,17 +284,19 @@ function makeSubcatsBar(cat) {
 		let cntel = document.createElement("div");
 		let el = document.createElement("img");
 		el.src = `icons/${cat["items"][i]["icon"]}`;
+		let txtc = document.createElement("span");
 		let txt = document.createElement("span");
 		txt.innerHTML = cat["items"][i]["name"];
-		txt.className = "itemlabel";
+		txtc.className = "itemlabel";
+		txtc.appendChild(txt)
 		if (cat["items"][i]["desc"]) {
 			let desc = document.createElement("span");
 			desc.className = "itemdesc";
 			desc.innerText = `\n${cat["items"][i]["desc"]}`;
-			txt.appendChild(desc);
+			txtc.appendChild(desc);
 		}
 		cntel.appendChild(el);
-		cntel.appendChild(txt);
+		cntel.appendChild(txtc);
 		cntel.className = "subcaticoncnt";
 		barel.appendChild(cntel);
 	}
@@ -305,6 +308,7 @@ let activesubcat = 0;
 let shiftheld = false;
 let container = document.createElement("div");
 let catbar = makeCatBar(XMB);
+let subcatChangeDiff = 0;
 let subcatsbart = document.createElement("div");
 subcatsbart.className = "subcatbar";
 container.className = "container";
@@ -321,9 +325,10 @@ function renderSubs() {
 	for (let i = 0; i < XMB.length; i++) {
 		if (i == activecat) {
 			catItemEls[i].style =
-				`opacity: 1;top: ${-0.5 + -4 * activesubcat}rem`;
+				`top: ${-0.5 + -4 * activesubcat}rem;`;
+			catItemEls[i].classList = "active"
 		} else {
-			catItemEls[i].style = "opacity: 0;";
+			catItemEls[i].classList = ""
 		}
 	}
 }
@@ -343,7 +348,8 @@ function renderSubItems() {
 }
 
 function setCatbarPos() {
-	catbar.style.left = `${16 + -4 * activecat}rem`;
+	catbar.style.left = `${16 + -8 * activecat}rem`;
+	catbar.childNodes[activecat].className = "caticoncnt active"
 }
 
 window.addEventListener("keyup", (e)=> {
@@ -353,6 +359,8 @@ window.addEventListener("keyup", (e)=> {
 })
 
 window.addEventListener("keydown", (event) => {
+	let success = false
+	catbar.childNodes[activecat].className = "caticoncnt"
 	switch (event.key) {
         case "Shift":
             shiftheld = true
@@ -361,22 +369,26 @@ window.addEventListener("keydown", (event) => {
 			if (activecat > 0) {
 				activecat--;
 				activesubcat = 0;
+				success = true
 			}
 			break;
 		case "ArrowRight":
 			if (activecat < XMB.length - 1) {
 				activesubcat = 0;
 				activecat++;
+				success = true
 			}
 			break;
 		case "ArrowUp":
 			if (activesubcat > 0) {
 				activesubcat--;
+				success = true
 			}
 			break;
 		case "ArrowDown":
 			if (activesubcat < XMB[activecat]["items"].length - 1) {
 				activesubcat++;
+				success = true
 			}
 			break;
 		case "Enter":
@@ -386,12 +398,18 @@ window.addEventListener("keydown", (event) => {
 			}
 			break;
 	}
+
+	if (success) {
+		tickSound.currentTime = 0
+		tickSound.play()
+	}
 	setCatbarPos();
 	renderSubs();
 	renderSubItems();
 });
 
 window.addEventListener("wheel", (e) => {
+	
 	if (e.deltaY < 0) {
 		if (activesubcat > 0) {
 			activesubcat--;
@@ -402,12 +420,15 @@ window.addEventListener("wheel", (e) => {
 		}
 	}
 	if (e.deltaX < 0 ||( (shiftheld && e.deltaY) < 0 && e.deltaY!=0)) {
+		catbar.childNodes[activecat].className = "caticoncnt"
 		if (activecat > 0) {
 			activecat--;
 			activesubcat = 0;
 		}
 	} else if (e.deltaX > 0 || shiftheld && e.deltaY > 0) {
+		catbar.childNodes[activecat].className = "caticoncnt"
 		if (activecat < XMB.length - 1) {
+			
 			activesubcat = 0;
 			activecat++;
 		}
