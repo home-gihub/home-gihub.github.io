@@ -1,0 +1,199 @@
+body, html { 
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    font-family: sans-serif ;
+
+}
+
+img {
+    image-rendering: crisp-edges;
+}
+
+dialog {
+        width: 100vw;
+    height: 100vh;
+    position: fixed;
+    animation: dlgfade 0.1s linear;
+    background-color: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(1vh);
+    padding: 0;
+    z-index: 9999;
+}
+
+dialog > h1 {
+    color: white;
+    position: fixed;
+    top: 5vh;
+    left: 12.5vw;
+    font-size: 5vh;
+    margin: 0;
+    animation: dlgfade 0.4s linear;
+}
+
+dialog[open] > #dlgmain {
+    width: 100vw;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    height: 75vh;
+    position: fixed;
+    top: 12.5vh;
+    font-size: 3vh;
+    align-content: center;
+    justify-content: center;
+    color: white;
+    margin: auto;
+    animation: dlglines 0.2s linear;
+}
+
+dialog > #dlgmain > section {
+    width: fit-content;
+    margin: auto;
+    justify-content: center;
+    align-content: center;
+    animation: dlgfade 0.4s linear;
+}
+
+
+dialog > #dlgmain > nav {
+    width: 100vw;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    position: fixed;
+    bottom: 15vh;
+    animation: dlgfade 0.4s linear;
+}
+
+@keyframes dlglines {
+    0% {
+        position: fixed;
+        top: 50vh;
+        height: 0;
+    }
+
+    100% {
+        position: fixed;
+        top: 12.5vh;
+    }
+}
+
+@keyframes dlgfade {
+    0% {
+       opacity: 0;
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+       opacity: 1;
+    }
+}
+
+
+dialog > #dlgmain > nav > a {
+
+      color: white;
+    text-decoration: none;
+}
+
+
+
+
+header {
+    position: absolute;
+    transition: left 0.1s linear;
+}
+
+.subcatbar {
+    z-index: 999;
+}
+
+.caticoncnt {
+    width: 4rem;
+    position: relative;
+    height: 4rem;
+    display: inline-block;
+}
+
+.caticoncnt > img {
+    width: 100%;
+    height: auto;
+}
+
+.subcatbar > section {
+    position: absolute;
+    display: inline-block;
+    left: 16rem;
+    top: 4rem;
+    width: 4rem;
+    transition: all 0.1s linear;
+}
+
+.subcaticoncnt {
+    width: 4rem;
+    height: 4rem;
+    display: block;
+    position: relative;
+    transition: all 0.1s linear;
+}
+
+.subcaticoncnt > .itemlabel {
+opacity: 0;
+}
+
+.subcaticoncnt.active > .itemlabel {
+ opacity: 1;
+}
+
+.subcaticoncnt > img {
+    width: 100%;
+    height: auto;
+    max-height: 4rem;
+}
+
+.container {
+    position: relative;
+    top: 8rem;
+}
+
+.itemlabel {
+    position: absolute;
+    color: white;
+    left: 5rem;
+    top: 1rem;
+    font-family: sans-serif;
+    text-shadow: 1px 1px 15px black,
+    1px 1px 15px black,
+    1px 1px 15px black,
+    1px 1px 15px black;
+    width: 100vw;
+    transition: opacity 0.2s linear;
+}
+
+.catlabel {
+    position: absolute;
+    color: white;
+    width: 4rem;
+    top: 4rem;
+    text-align: center;
+    left: 0;
+    font-family: sans-serif;
+    text-shadow: 1px 1px 15px black,
+    1px 1px 15px black,
+    1px 1px 15px black,
+    1px 1px 15px black;
+}
+
+
+.fade{
+    opacity: 0.5;
+}
+
+.subcaticoncnt.active {
+    margin-top: 7rem;
+    margin-bottom: 1rem;
+    transform: scale(1.1);
+}
