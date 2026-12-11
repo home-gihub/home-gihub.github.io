@@ -23,6 +23,89 @@ XMB = [
 		],
 	},
 	{
+		name: "Music",
+		icon: "Music.png",
+		items: [
+			{
+				name: "Stop Music",
+				icon: "Setting.png",
+				action: () => {
+					pauseVid()
+				},
+			},
+			{
+				name: "Quazar - Hybrid Song",
+				icon: "Music.png",
+				action: () => {
+					playVidById("Cn3zPyLAqhU")
+				},
+			},
+			{
+				name: "Sin Project - Drugs",
+				icon: "Music.png",
+				action: () => {
+					playVidById("arj2HWaiQvw")
+				},
+			},
+			{
+				name: "DST - Blam",
+				icon: "Music.png",
+				action: () => {
+					playVidById("XS4EDx-eiZc")
+				},
+			},
+			{
+				name: "Pokémon OST - Driftveil City",
+				icon: "Music.png",
+				action: () => {
+					playVidById("REJJxymwUa4")
+				},
+			},
+			{
+				name: "LazyTown - We Are Number One",
+				icon: "Music.png",
+				action: () => {
+					playVidById("PfYnvDL0Qcw")
+				},
+			},
+			{
+				name: "NeomatrixCLT & Feedroise - We Didn't Start This Website",
+				icon: "Music.png",
+				action: () => {
+					playVidById("mnU6xi5Xqlg")
+				},
+			},
+			{
+				name: "Tatsh & NAOKI - RED ZONE (Long Version)",
+				icon: "Music.png",
+				action: () => {
+					playVidById("svcwONrLRdQ")
+				},
+			},
+			{
+				name: "DJ Freak - DJ Eban",
+				icon: "Music.png",
+				action: () => {
+					playVidById("fo0A31MayT8")
+				},
+			},
+			{
+				name: "NIGHTkilla - Nine Circles",
+				icon: "Music.png",
+				action: () => {
+					playVidById("2ftEN3CzbuE")
+				},
+			},
+			{
+				name: "Karsten Koch - Aryx",
+				icon: "Music.png",
+				action: () => {
+					playVidById("u35crz9xZG4")
+				},
+			},
+		],
+	},
+	{
 		name: "Things",
 		icon: "Controller.png",
 		items: [
@@ -367,8 +450,8 @@ window.addEventListener("keydown", (event) => {
             break
 		case "ArrowLeft":
 			if (activecat > 0) {
-				activecat--;
 				activesubcat = 0;
+				activecat--;
 				success = true
 			}
 			break;
