@@ -42,42 +42,42 @@ XMB = [
 			},
 			{
 				name: "Sin Project - Drugs",
-				icon: "Music.png",
+				icon: "music/Sin Project - Drugs.jpg",
 				action: () => {
 					playVidById("arj2HWaiQvw")
 				},
 			},
 			{
 				name: "DST - Blam",
-				icon: "Music.png",
+				icon: "music/DST - Blam.png",
 				action: () => {
 					playVidById("XS4EDx-eiZc")
 				},
 			},
 			{
 				name: "Pokémon OST - Driftveil City",
-				icon: "Music.png",
+				icon: "music/Pokémon OST - Driftveil City.jpg",
 				action: () => {
 					playVidById("REJJxymwUa4")
 				},
 			},
 			{
 				name: "LazyTown - We Are Number One",
-				icon: "Music.png",
+				icon: "music/LazyTown - We Are Number One.png",
 				action: () => {
 					playVidById("PfYnvDL0Qcw")
 				},
 			},
 			{
 				name: "NeomatrixCLT & Feedroise - We Didn't Start This Website",
-				icon: "Music.png",
+				icon: "music/NeomatrixCLT & Feedroise - We Didn't Start This Website.png",
 				action: () => {
 					playVidById("mnU6xi5Xqlg")
 				},
 			},
 			{
 				name: "Tatsh & NAOKI - RED ZONE (Long Version)",
-				icon: "Music.png",
+				icon: "music/Tatsh & NAOKI - RED ZONE (Long Version).jpg",
 				action: () => {
 					playVidById("svcwONrLRdQ")
 				},
@@ -91,7 +91,7 @@ XMB = [
 			},
 			{
 				name: "NIGHTkilla - Nine Circles",
-				icon: "Music.png",
+				icon: "music/NIGHTkilla - Nine Circles.jpg",
 				action: () => {
 					playVidById("2ftEN3CzbuE")
 				},
@@ -115,7 +115,7 @@ XMB = [
 					window.location = "./creations/checker/index.html";
 				},
 				desc: "A checkerboard",
-				icon: "Controller.png",
+				icon: "things/Checker.png",
 			},
 			{
 				name: "Emergency Checkatrade",
@@ -124,7 +124,7 @@ XMB = [
 						"./creations/emmergencycheckatrade/index.html";
 				},
 				desc: "An emergency checkatrade button for when you need to check your trades",
-				icon: "Controller.png",
+				icon: "things/Emergency Checkatrade.png",
 			},
 			{
 				name: "Evil Spotify",
@@ -132,7 +132,7 @@ XMB = [
 					window.location = "./creations/evilspotify/index.html";
 				},
 				desc: "It's evil!",
-				icon: "Controller.png",
+				icon: "things/Evil Spotify.png",
 			},
 			{
 				name: "Premium",
@@ -140,7 +140,7 @@ XMB = [
 					window.location = "./creations/premium/index.html";
 				},
 				desc: "Pay for premium ui?",
-				icon: "Controller.png",
+				icon: "things/Premium.png",
 			},
 			{
 				name: "Shop bing bong simulator",
@@ -148,7 +148,7 @@ XMB = [
 					window.location = "./creations/shopbingbong/index.html";
 				},
 				desc: "Every bing bong 2¢",
-				icon: "Controller.png",
+				icon: "things/Shop bing bong simulator.png",
 			},
 			{
 				name: "Spring Field Police Dept",
@@ -157,7 +157,7 @@ XMB = [
 						"./creations/springfieldpolicedepartment/index.html";
 				},
 				desc: "Simpsons",
-				icon: "Controller.png",
+				icon: "things/Spring Field Police Dept.png",
 			},
 			{
 				name: "Zooming Text Maker",
@@ -165,7 +165,7 @@ XMB = [
 					window.location = "./creations/zoommaker/index.html";
 				},
 				desc: "YTMND throwback",
-				icon: "Controller.png",
+				icon: "things/3D Text Maker.png",
 			},
 			{
 				name: "Text font generator",
@@ -270,7 +270,7 @@ XMB = [
 					window.location = "https://x8bitrain.github.io/webXash";
 				},
 				desc: "Half - Life and CS:1.6 on web. You need to buy Half - Life to play the full thing. \nBut you can play uplink and the demo.",
-				icon: "ControllerLink.png",
+				icon: "links/WebXash.png",
 			},
 			{
 				name: "SMB 1 scratch",
@@ -279,7 +279,7 @@ XMB = [
 						"https://scratch.mit.edu/projects/425822460";
 				},
 				desc: "Super Mario Bros 1 on Scratch. Very impressive port!",
-				icon: "ControllerLink.png",
+				icon: "links/SMB 1 Scratch.png",
 			},
 			{
 				name: "Classicube",
@@ -287,7 +287,7 @@ XMB = [
 					window.location = "https://www.classicube.net";
 				},
 				desc: "Minecraft Classic reverse engineered. What do I even need to say?",
-				icon: "ControllerLink.png",
+				icon: "links/Classicube.png",
 			},
 			{
 				name: "Happy Wheels",
@@ -296,7 +296,7 @@ XMB = [
 						"https://totaljerkface.com/happy_wheels.tjf";
 				},
 				desc: "Classic physics obstacle course game. \n (Warning: Cartoony blood and guts)",
-				icon: "ControllerLink.png",
+				icon: "links/Happy Wheels.png",
 			},
 			{
 				name: "Infinite Craft",
@@ -304,7 +304,7 @@ XMB = [
 					window.location = "https://neal.fun/infinite-craft";
 				},
 				desc: "Craft anything and everything you can think of.",
-				icon: "ControllerLink.png",
+				icon: "links/Infinite Craft.png",
 			},
 			{
 				name: "Krunker.io",
@@ -312,7 +312,7 @@ XMB = [
 					window.location = "https://krunker.io";
 				},
 				desc: "Blocky FPS game.",
-				icon: "ControllerLink.png",
+				icon: "links/Krunker.png",
 			},
 		],
 	},
@@ -408,7 +408,7 @@ function renderSubs() {
 	for (let i = 0; i < XMB.length; i++) {
 		if (i == activecat) {
 			catItemEls[i].style =
-				`top: ${-0.5 + -4 * activesubcat}rem;`;
+				`top: ${-1.5 + -5 * activesubcat}rem;`;
 			catItemEls[i].classList = "active"
 		} else {
 			catItemEls[i].classList = ""
@@ -424,6 +424,8 @@ function renderSubItems() {
 		} else if (i == activesubcat) {
 			catItemEls[activecat].childNodes[i].classList =
 				"subcaticoncnt active";
+		}else if (i == activesubcat + 1) {
+			catItemEls[activecat].childNodes[i].classList = "subcaticoncnt afteractive";
 		} else {
 			catItemEls[activecat].childNodes[i].classList = "subcaticoncnt";
 		}
