@@ -336,6 +336,15 @@ XMB = [
 <a href="https://hotlinewebring.club/home-gihub/previous" target="_top">next »</a>
 </span>`,
                 icon: "WWW.png"
+            },
+            {
+                name: `<!-- CDRING START -->
+<div id='cdr'>
+<script type="text/javascript" src="https://cdring.neocities.org/cdring/onionring-variables.js"></script>
+<script type="text/javascript" src="https://cdring.neocities.org/cdring/onionring-widget.js"></script>
+    </div>
+<!-- CDRING END -->`,
+                icon: "WWW.png"
             }
         ]
     }
