@@ -141,6 +141,7 @@ header {
 
 .subcatbar > section {
     position: absolute;
+    pointer-events: none;
     display: inline-block;
     left: 10rem;
     top: 4rem;
@@ -151,6 +152,7 @@ header {
 
 .subcatbar > section.active {
     opacity: 1;
+    pointer-events:all;
     left: 16rem;
 }
 
@@ -227,7 +229,7 @@ opacity: 0;
     transition: opacity 0.2s linear;
 }
 
-.itemlabel > span:first-child {
+.subcaticoncnt.active >.itemlabel > span:first-child {
         animation: flashshadow forwards infinite linear 2s;
 }
 
